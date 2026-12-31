@@ -6,5 +6,6 @@
     "name": "SourcePilot"
   },
   "homepage": "https://sourcepilot.ai",
-  "privacyPolicyUrl": "https://www.sourcepilot.ai/privacypolicy"
+  "privacyPolicyUrl": "https://www.sourcepilot.ai/privacypolicy",
+  "license": "MIT"
 }
