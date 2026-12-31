@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sourcepilot": {
+      "type": "http",
+      "url": "${SOURCEPILOT_MCP_URL:-https://api.sourcepilot.ai/mcp}"
+    }
+  }
+}

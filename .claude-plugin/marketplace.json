@@ -1,0 +1,14 @@
+{
+  "name": "sourcepilot",
+  "description": "SourcePilot's plugins for coding agents.",
+  "owner": {
+    "name": "SourcePilot"
+  },
+  "plugins": [
+    {
+      "name": "sourcepilot",
+      "source": "./plugins/sourcepilot",
+      "description": "Work from a SourcePilot project in Claude Code: read the specification, propose changes to it, and build what it says."
+    }
+  ]
+}

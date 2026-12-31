@@ -1,0 +1,10 @@
+{
+  "name": "sourcepilot",
+  "version": "0.1.0",
+  "description": "Work from a SourcePilot project in Claude Code: read the specification, propose changes to it, and build what it says.",
+  "author": {
+    "name": "SourcePilot"
+  },
+  "homepage": "https://sourcepilot.ai",
+  "privacyPolicyUrl": "https://www.sourcepilot.ai/privacypolicy"
+}
